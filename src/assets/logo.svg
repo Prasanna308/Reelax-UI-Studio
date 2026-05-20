@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 40" fill="none">
+  <!-- Gradient for brand colors -->
+  <defs>
+    <linearGradient id="logo-grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+  <!-- Beautiful Hexagonal Icon -->
+  <path d="M20 5 L35 13.66 V31 L20 39.66 L5 31 V13.66 Z" fill="url(#logo-grad)" opacity="0.15" />
+  <path d="M20 9 L31.5 15.64 V29 L20 35.64 L8.5 29 V15.64 Z" stroke="url(#logo-grad)" stroke-width="2.5" stroke-linejoin="round" />
+  <circle cx="20" cy="22.3" r="5" fill="url(#logo-grad)" />
+  <!-- Text Logo -->
+  <text x="46" y="27" font-family="'Poppins', sans-serif" font-size="20" font-weight="700" fill="#0f172a" letter-spacing="-0.5">Reelax</text>
+</svg>
